@@ -1,0 +1,122 @@
+import java.util.Scanner;
+
+public class week2lab2 {
+    public static void main(String[] args){
+        Scanner input = new Scanner(System.in);
+
+        //problem 1
+//        double priceCoppuchino = 4.50;
+//        double priceMuffin = 3.00;
+//        double taxRate = 0.08;
+//        double tip = 5.00;
+//        System.out.println("Enter number of cappuchinos :");
+//        int cappuchinos=input.nextInt();
+//        System.out.println("Enter number of muffins:");
+//        int muffins =input.nextInt();
+//        double half = (cappuchinos*priceCoppuchino)+(muffins*priceMuffin);
+//        double tax = half*taxRate;
+//        double grandTotal = half+tax +tip;
+//        System.out.printf("The grand total: $%.2f", grandTotal);
+
+
+        //Problem 2
+//        System.out.println("Distance:");
+//        double distance =input.nextDouble();
+//        double f = 0.085;
+//        double fuel = f*distance;
+//        double price = 12500;
+//        double cost  = fuel *price;
+//        System.out.printf("Distance: %.2f%n", distance);
+//        System.out.printf("Fuel needed: %.2f Liters\n", fuel);
+//        System.out.printf("Total cost: %.2f UZS\n", cost);
+
+
+        //Problem 3
+//        System.out.println("Enter number of seconds:");
+//        int sec = input.nextInt();
+//        int hour = sec/3600;
+//        int secremain = sec % 3600;
+//        int min = secremain /60;
+//        int second= min % 60;
+//         System.out.println(hour+" hours , "+min+" minutes, "+second+" seconds");
+
+
+        //Problem 4
+//        System.out.println("Enter your age: ");
+//        int age = input.nextInt();
+//        if ( age<1) System.out.println("Invalid age");
+//        else if (age< 12) System.out.println( "Ticket price: $7");
+//        else if (age<17) System.out.println(" Ticket price: $10");
+//        else if (age<64) System.out.println("Ticket price: $15");
+//        else System.out.println(" Ticket price: $10");
+
+        //Problem 5
+//        System.out.println("Enter a year:");
+//        int year = input.nextInt();
+//        if (year % 400 == 0) System.out.println(" Leap Year");
+//        else if (year % 100 ==0) System.out.println("Not a Leap Year");
+//        else if ( year % 4 == 0) System.out.println("Leap Year");
+//        else System.out.println(" Not a Leap Year");
+
+        //Problem 6
+//        System.out.println("Enter a weight of the object : ");
+//        double w = input.nextDouble();
+//        double p = w - 10;
+//        double price = 10.00 + 2.00*p;
+//        if ( w <3) System.out.println(" Shipping cost : $5.00");
+//        else if (w<11) System.out.print(" Shipping cost  : $10.00");
+//        else System.out.printf("Shipping cost: $%.2f",price);
+
+
+        // Problem 7
+//        int pin = 1234;
+//        int attemps = 0;
+//        while ( attemps<3){
+//            System.out.println(" Enter pin code:");
+//            int enteredPin = input.nextInt();
+//            if ( enteredPin==pin) {
+//                System.out.println( " Access Granted");
+//                break;
+//            }else{ System.out.println("Try again :");
+//                attemps++;
+//            }
+//        }
+//        if (attemps == 3){
+//            System.out.println("Accaunt locked");
+//        }
+
+        //Problem 8
+//        int p = 100000;
+//        int year =0;
+//        while (p<200000){
+//            year++;
+//            p = (int)(p*1.05);
+//            System.out.println("Year "+year+" :"+p);
+//        }
+//        System.out.println("It will take" +year+" years to double.");
+//
+
+
+        // Problem 9
+//        System.out.println("Enter a number:");
+//        int number = input.nextInt();
+//        while (number<50){
+//            if (number%3==0) System.out.println("Fizz");
+//                else if (number% 5==0) System.out.println("Buzz");
+//                else if (number%15==0) System.out.println("FizzBuzz");
+//                else System.out.println(number);
+//                number++;
+//        }
+
+        //Problem 10
+
+//        System.out.println("Enter number of years:");
+//        int years =input.nextInt();
+//        double Balance=1000;
+//        for (int year= 1; year<=years; year++){
+//            Balance = Balance+(Balance*0.05);
+//            System.out.printf("Year:%d $%.2f\n",year,Balance);
+//        }
+        
+    }
+}
